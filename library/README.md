@@ -15,6 +15,7 @@
                               gradient-blend, depth-3d
     checklist.md              배포 전 점검
   add-design-reference/     ← 새 레퍼런스를 넣을 때 쓰는 스킬
+  (그 밖의 폴더)            ← 외부 디자인 스킬 21개, library/external/README.md 참고
 library/
   sources.md                  모든 레퍼런스 카탈로그 (ID, 태그, 핵심, 반영 위치)
   sites.md                    분야별 레퍼런스 사이트

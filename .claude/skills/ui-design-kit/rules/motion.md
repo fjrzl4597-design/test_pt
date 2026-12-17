@@ -4,7 +4,7 @@
 
 ## 기본 규칙
 - 모든 인터랙티브 요소에 **hover / active / focus-visible / disabled** 상태를 만든다.
-- 누르면 살짝 눌림(`scale(.97)`), 토글은 슬라이드, 로딩은 스피너나 스켈레톤을 쓴다.
+- 누르면 살짝 눌림(`scale(.96)`, .95 미만 금지), 토글은 슬라이드, 로딩은 스피너나 스켈레톤을 쓴다.
 - 길이 150~300ms(`--dur-fast`, `--dur-base`), easing은 `--ease-out`. 고급 톤은 부드럽게, 유쾌한 톤은 `--ease-spring`.
 - 스크롤에 맞춘 등장(스크롤텔링)은 섹션당 한 번만, 과하지 않게.
 - `prefers-reduced-motion: reduce`이면 모션을 끈다(tokens.css에 포함).
