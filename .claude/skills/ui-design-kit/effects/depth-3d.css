@@ -1,0 +1,29 @@
+/* 3D 입체 효과: 공간감, 마우스를 따라 기울어지는 카드, 카드 뒤집기
+   쓰는 곳: 히어로 오브젝트, 게임 카드, 상품 쇼케이스
+   주의: 성능. transform과 opacity만 애니메이션한다. 실제 3D 모델은 three.js를 쓴다. */
+.tilt-wrap { perspective: 900px; }
+.tilt {
+  transform-style: preserve-3d;
+  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 200ms cubic-bezier(.22,1,.36,1);
+  will-change: transform;
+}
+.tilt > .pop { transform: translateZ(40px); }  /* 튀어나오는 층 */
+
+/* 카드 뒤집기 (31 Card Flip) */
+.flip { perspective: 900px; }
+.flip__inner { position: relative; transform-style: preserve-3d; transition: transform 500ms cubic-bezier(.22,1,.36,1); }
+.flip.is-flipped .flip__inner { transform: rotateY(180deg); }
+.flip__face { backface-visibility: hidden; position: absolute; inset: 0; }
+.flip__back { transform: rotateY(180deg); }
+
+/* JS (기울임):
+document.querySelectorAll('.tilt').forEach(el => {
+  el.addEventListener('pointermove', e => {
+    const r = el.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    el.style.setProperty('--ry', (x * 14) + 'deg'); el.style.setProperty('--rx', (-y * 14) + 'deg');
+  });
+  el.addEventListener('pointerleave', () => { el.style.setProperty('--rx','0deg'); el.style.setProperty('--ry','0deg'); });
+});
+*/

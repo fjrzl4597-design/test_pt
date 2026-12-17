@@ -1,0 +1,21 @@
+/* 블렌드 효과: 여러 색을 부드럽게 섞은 몽환적인 배경(메시 그레이디언트)
+   쓰는 곳: 히어로 배경, 포스터형 화면, 로딩 화면
+   주의: 위에 올리는 글자는 대비를 확인한다(필요하면 반투명 패널을 깐다). */
+.blend-bg {
+  background:
+    radial-gradient(40% 50% at 20% 30%, rgba(255,140,180,.55), transparent 70%),
+    radial-gradient(45% 55% at 80% 20%, rgba(120,160,255,.55), transparent 70%),
+    radial-gradient(50% 60% at 60% 85%, rgba(120,230,200,.5), transparent 70%),
+    #F4F1FA;
+  background-size: 140% 140%;
+  animation: blend-drift 18s ease-in-out infinite alternate;
+}
+@keyframes blend-drift { from { background-position: 0% 0%; } to { background-position: 100% 100%; } }
+
+/* 게임과 네온 톤 */
+.blend-neon {
+  background:
+    radial-gradient(40% 50% at 15% 20%, rgba(255,79,163,.45), transparent 70%),
+    radial-gradient(45% 55% at 85% 80%, rgba(67,224,200,.4), transparent 70%),
+    #0E0B1F;
+}
