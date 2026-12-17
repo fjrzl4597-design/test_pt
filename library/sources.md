@@ -16,3 +16,4 @@
 | R009 | - | [@anside_design](https://www.instagram.com/reel/DgFUOPxtOJK/) | 릴 | motion component | The ABC of UI 마이크로 인터랙션 42가지 | motion |
 | R010 | - | [@leem0gi](https://www.instagram.com/reel/Dg9pVx5TEpF/) | 릴 | spacing | 여백 규칙 5개(8·16·24, 묶음 8/24, 왼쪽 시작선, 카드 여백 균등, 버튼 48/8) | spacing, tokens |
 | R011 | - | [@studio.nutty](https://www.instagram.com/reel/DGNKpVJvC6h/) | 릴 | effect | 글래스모피즘, 3D, 뉴모피즘, 블렌드, 메탈릭 | effects/* |
+| R012 | 2026-07-27 | [@ai_freaks.kr](https://www.instagram.com/p/DbSpDZ8GuXo/) | 캐러셀 10장 | sites workflow | AI 디자인 도구·스킬 8개: DESIGN.md, UI Skills, emilkowalski/skills, make-interfaces-feel-better, 디자인 QA 자동화 프롬프트, Lazyweb, NameThatUI, MotionSites | library/sites, ux |
