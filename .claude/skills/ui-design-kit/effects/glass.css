@@ -1,0 +1,33 @@
+/* 글래스모피즘, 리퀴드 글래스
+   쓰는 곳: 모달, 내비게이션 바, 게임 HUD, 히어로 위 카드
+   주의: 뒤 배경이 복잡하면 글자가 안 읽힌다. 배경을 흐리게 하거나 패널 불투명도를 올린다. */
+.glass {
+  background: rgba(255,255,255,.14);
+  border: 1px solid rgba(255,255,255,.28);
+  border-radius: 20px;
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  box-shadow: 0 8px 32px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.35);
+}
+@media (prefers-color-scheme: dark) {
+  .glass { background: rgba(20,22,28,.45); border-color: rgba(255,255,255,.12); }
+}
+
+/* 리퀴드 글래스: 위쪽 하이라이트 + 움직이는 빛 반사 */
+.liquid-glass { position: relative; overflow: hidden; }
+.liquid-glass::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: radial-gradient(120% 60% at 30% 0%, rgba(255,255,255,.45), transparent 55%);
+  mix-blend-mode: overlay;
+}
+.liquid-glass::after {
+  content: ""; position: absolute; inset: -40%; pointer-events: none;
+  background: conic-gradient(from 0deg, transparent 0 70%, rgba(255,255,255,.18) 80%, transparent 90%);
+  animation: lg-spin 8s linear infinite;
+}
+@keyframes lg-spin { to { transform: rotate(1turn); } }
+
+/* 지원하지 않는 브라우저 */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass { background: rgba(255,255,255,.85); }
+}

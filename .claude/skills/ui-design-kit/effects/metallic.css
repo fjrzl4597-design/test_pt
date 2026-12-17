@@ -1,0 +1,19 @@
+/* 메탈릭 텍스처: 금속 광택으로 프리미엄 느낌
+   쓰는 곳: 보상, 배지, 등급, 프리미엄 버튼, 레트로퓨처 타이틀
+   주의: 한 화면에 한 곳만. 남용하면 싸 보인다. */
+.metal-gold   { --m1:#7A5A12; --m2:#F6E27A; --m3:#B8860B; --m4:#FFF4C2; }
+.metal-silver { --m1:#5E6670; --m2:#F2F4F7; --m3:#9AA3AE; --m4:#FFFFFF; }
+.metallic {
+  background: linear-gradient(135deg, var(--m1,#5E6670) 0%, var(--m2,#F2F4F7) 28%, var(--m3,#9AA3AE) 52%, var(--m4,#FFF) 70%, var(--m1,#5E6670) 100%);
+  background-size: 200% 200%;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.6), inset 0 -1px 0 rgba(0,0,0,.25), 0 4px 12px rgba(0,0,0,.2);
+  color: #1A1A1A;
+}
+.metallic--shine { animation: metal-shine 3s ease-in-out infinite; }
+@keyframes metal-shine { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+
+/* 금속 글자 */
+.metallic-text {
+  background: linear-gradient(180deg, #FFFFFF 0%, #C9CED6 45%, #6B7280 55%, #E5E7EB 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}

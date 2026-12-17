@@ -1,0 +1,14 @@
+/* 뉴모피즘: 부드럽게 부풀린 느낌, 물리 버튼을 누르는 촉감
+   쓰는 곳: 컨트롤, 다이얼, 토글, 핀테크 위젯
+   주의: 명암 대비가 낮다. 텍스트와 아이콘은 진하게, 상태는 색으로도 구분한다. */
+.neu-surface { --neu-bg: #E8ECF1; background: var(--neu-bg); }
+.neu {
+  background: var(--neu-bg, #E8ECF1);
+  border-radius: 20px;
+  box-shadow: 8px 8px 16px rgba(163,177,198,.6), -8px -8px 16px rgba(255,255,255,.9);
+  transition: box-shadow 180ms cubic-bezier(.22,1,.36,1);
+}
+.neu:active, .neu[aria-pressed="true"] {
+  box-shadow: inset 6px 6px 12px rgba(163,177,198,.6), inset -6px -6px 12px rgba(255,255,255,.9);
+}
+.neu:focus-visible { outline: 2px solid #3B6FD8; outline-offset: 3px; }
