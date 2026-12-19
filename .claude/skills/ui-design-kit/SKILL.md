@@ -48,6 +48,27 @@ AI 초안을 그대로 내지 말고, 아래 규칙으로 디테일을 다듬은
 | 배포 전 점검 | `checklist.md` |
 | 원본 레퍼런스와 출처 | 저장소의 `library/sources.md`, `library/sites.md` |
 
+## 외부 스킬과 함께 쓰기
+
+이 키트가 기본 규칙(여백, 글자, 색, 레이아웃)이고, 아래 외부 스킬은 디테일과 모션을 더 깊게 다룬다.
+겹치는 값은 이 키트를 따른다(예: 터치 영역은 48px).
+
+| 상황 | 함께 부를 스킬 |
+|---|---|
+| 완성도 다듬기, "뭔가 어색해" | `make-interfaces-feel-better` (19가지 원칙, quick/full 리뷰) |
+| 컴포넌트 인터랙션과 디테일 전반 | `emil-design-eng` |
+| 새 애니메이션 만들기 | `animate`, 여러 요소가 같이 움직이면 `choreograph` |
+| 모션 이름을 모를 때 | `animation-vocabulary` |
+| 드래그, 스와이프, 시트 | `gestures`, `apple-design` |
+| 끊기거나 버벅이는 모션 | `animation-performance`, `interrupt-ui` |
+| 레이아웃이 튀는 문제 | `fix-layout-shift` |
+| 모바일에서 앱처럼 | `mobile-native` |
+| 극단적인 데이터로 깨보기 | `break-ui` |
+| 모션 검토 | `review-animations`, `find-animation-opportunities`, `remove-animations` |
+| 만들기 전 조사, 시안 여러 개 | `ui-research`, `prototype` |
+
+출처와 라이선스: 저장소의 `library/external/README.md`
+
 ## 새 레퍼런스가 들어오면
 
 사용자가 디자인 관련 링크나 이미지를 주면 `add-design-reference` 스킬의 절차대로
