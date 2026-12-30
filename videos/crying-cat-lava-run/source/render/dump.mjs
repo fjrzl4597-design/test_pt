@@ -1,0 +1,1 @@
+import * as S from './src/story.js';import fs from 'fs';const o=[];for(let n=0;n<S.NF;n++){const c=S.cat(n/30);o.push(c)}fs.writeFileSync('../w/cat.json',JSON.stringify(o));console.log(S.NF,S.ORBS.length)

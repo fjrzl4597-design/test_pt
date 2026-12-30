@@ -1,0 +1,3 @@
+import http from 'http';import fs from 'fs';import path from 'path';const root=path.resolve('pub');
+http.createServer((q,r)=>{const u=decodeURIComponent(q.url.split('?')[0]);if(q.method==='POST'){const b=[];q.on('data',d=>b.push(d));q.on('end',()=>{fs.writeFileSync('..'+u,Buffer.concat(b));r.end('ok')});return}
+const f=path.join(root,u==='/'?'index.html':u);if(!f.startsWith(root)||!fs.existsSync(f)){r.statusCode=404;return r.end()}const T={'.html':'text/html','.js':'text/javascript','.webp':'image/webp','.png':'image/png','.json':'application/json'};r.setHeader('content-type',T[path.extname(f)]||'');r.end(fs.readFileSync(f))}).listen(8123,'127.0.0.1');
