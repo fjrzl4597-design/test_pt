@@ -1,6 +1,6 @@
 # 우는 고양이의 용암 던전 도전기
 
-1080×1920, 30fps, 18.4초. 완성본: `crying-cat-lava-run.mp4`
+1080×1920, 30fps, 18.4초. 고화질본: `crying-cat-lava-run.mp4`, 인스타 업로드용(12MB): `crying-cat-lava-run-instagram.mp4`
 
 ## 구조
 - `source/render/src/story.js`: 스토리 시간표. 카메라, 고양이, 화살, UI, 효과음이 모두 이 파일을 읽는다.
